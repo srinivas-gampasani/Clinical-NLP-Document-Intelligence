@@ -1,0 +1,182 @@
+{
+  "doc_id": "DOC002",
+  "patient_id": "PT-1002",
+  "doc_type": "radiology_report",
+  "entity_counts": {
+    "DIAGNOSIS": 9,
+    "MEDICATION": 0,
+    "PROCEDURE": 6,
+    "LAB_VALUE": 0,
+    "ANATOMY": 6
+  },
+  "entities": [
+    {
+      "text": "CHEST CT",
+      "label": "PROCEDURE",
+      "start": 19,
+      "end": 27,
+      "confidence": 0.8,
+      "context": "RADIOLOGY REPORT - CHEST CT WITH CONTRAST Clinical Indication: Eval"
+    },
+    {
+      "text": "pulmonary nodule",
+      "label": "DIAGNOSIS",
+      "start": 77,
+      "end": 93,
+      "confidence": 0.95,
+      "context": "RAST Clinical Indication: Evaluation of pulmonary nodule identified on prior chest X-ray. Findin"
+    },
+    {
+      "text": "chest X-ray",
+      "label": "PROCEDURE",
+      "start": 114,
+      "end": 125,
+      "confidence": 0.95,
+      "context": "of pulmonary nodule identified on prior chest X-ray. Findings: There is a 1.2 cm spiculated"
+    },
+    {
+      "text": "right upper lobe",
+      "label": "ANATOMY",
+      "start": 180,
+      "end": 196,
+      "confidence": 0.95,
+      "context": "re is a 1.2 cm spiculated nodule in the right upper lobe, suspicious for malignancy. No mediasti"
+    },
+    {
+      "text": "malignancy",
+      "label": "DIAGNOSIS",
+      "start": 213,
+      "end": 223,
+      "confidence": 0.95,
+      "context": "in the right upper lobe, suspicious for malignancy. No mediastinal lymphadenopathy. Mild b"
+    },
+    {
+      "text": "lymphadenopathy",
+      "label": "ANATOMY",
+      "start": 240,
+      "end": 255,
+      "confidence": 0.95,
+      "context": "spicious for malignancy. No mediastinal lymphadenopathy. Mild bilateral pleural effusions noted"
+    },
+    {
+      "text": "bilateral pleural effusions",
+      "label": "DIAGNOSIS",
+      "start": 262,
+      "end": 289,
+      "confidence": 0.95,
+      "context": "y. No mediastinal lymphadenopathy. Mild bilateral pleural effusions noted. The heart appears mildly enlarge"
+    },
+    {
+      "text": "bilateral pleural",
+      "label": "ANATOMY",
+      "start": 262,
+      "end": 279,
+      "confidence": 0.95,
+      "context": "y. No mediastinal lymphadenopathy. Mild bilateral pleural effusions noted. The heart appears mild"
+    },
+    {
+      "text": "cardiomegaly",
+      "label": "DIAGNOSIS",
+      "start": 347,
+      "end": 359,
+      "confidence": 0.95,
+      "context": "appears mildly enlarged consistent with cardiomegaly. Coronary artery calcifications are pre"
+    },
+    {
+      "text": "Coronary artery",
+      "label": "ANATOMY",
+      "start": 361,
+      "end": 376,
+      "confidence": 0.95,
+      "context": "enlarged consistent with cardiomegaly. Coronary artery calcifications are present. Impression:"
+    },
+    {
+      "text": "Right upper lobe",
+      "label": "ANATOMY",
+      "start": 417,
+      "end": 433,
+      "confidence": 0.95,
+      "context": "calcifications are present. Impression: Right upper lobe pulmonary nodule measuring 1.2cm - reco"
+    },
+    {
+      "text": "pulmonary nodule",
+      "label": "DIAGNOSIS",
+      "start": 434,
+      "end": 450,
+      "confidence": 0.95,
+      "context": "e present. Impression: Right upper lobe pulmonary nodule measuring 1.2cm - recommend PET-CT scan"
+    },
+    {
+      "text": "CT scan",
+      "label": "PROCEDURE",
+      "start": 483,
+      "end": 490,
+      "confidence": 0.8,
+      "context": "nodule measuring 1.2cm - recommend PET-CT scan and pulmonology referral. Mild cardiome"
+    },
+    {
+      "text": "pulmonology referral",
+      "label": "PROCEDURE",
+      "start": 495,
+      "end": 515,
+      "confidence": 0.95,
+      "context": "uring 1.2cm - recommend PET-CT scan and pulmonology referral. Mild cardiomegaly. Bilateral pleural e"
+    },
+    {
+      "text": "cardiomegaly",
+      "label": "DIAGNOSIS",
+      "start": 522,
+      "end": 534,
+      "confidence": 0.95,
+      "context": "-CT scan and pulmonology referral. Mild cardiomegaly. Bilateral pleural effusions likely rel"
+    },
+    {
+      "text": "Bilateral pleural effusions",
+      "label": "DIAGNOSIS",
+      "start": 536,
+      "end": 563,
+      "confidence": 0.95,
+      "context": "ulmonology referral. Mild cardiomegaly. Bilateral pleural effusions likely related to heart failure. Recomm"
+    },
+    {
+      "text": "Bilateral pleural",
+      "label": "ANATOMY",
+      "start": 536,
+      "end": 553,
+      "confidence": 0.95,
+      "context": "ulmonology referral. Mild cardiomegaly. Bilateral pleural effusions likely related to heart failu"
+    },
+    {
+      "text": "heart failure",
+      "label": "DIAGNOSIS",
+      "start": 582,
+      "end": 595,
+      "confidence": 0.95,
+      "context": "ral pleural effusions likely related to heart failure. Recommendation: Urgent referral to pul"
+    },
+    {
+      "text": "CT scan",
+      "label": "PROCEDURE",
+      "start": 649,
+      "end": 656,
+      "confidence": 0.8,
+      "context": "on: Urgent referral to pulmonology. PET-CT scan recommended within 2 weeks. Cardiology"
+    },
+    {
+      "text": "Cardiology consultation",
+      "label": "PROCEDURE",
+      "start": 685,
+      "end": 708,
+      "confidence": 0.95,
+      "context": "PET-CT scan recommended within 2 weeks. Cardiology consultation for management of heart failure."
+    },
+    {
+      "text": "heart failure",
+      "label": "DIAGNOSIS",
+      "start": 727,
+      "end": 740,
+      "confidence": 0.95,
+      "context": "rdiology consultation for management of heart failure."
+    }
+  ]
+}

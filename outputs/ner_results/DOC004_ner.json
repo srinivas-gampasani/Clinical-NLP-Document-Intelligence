@@ -1,0 +1,150 @@
+{
+  "doc_id": "DOC004",
+  "patient_id": "PT-1004",
+  "doc_type": "discharge_summary",
+  "entity_counts": {
+    "DIAGNOSIS": 5,
+    "MEDICATION": 4,
+    "PROCEDURE": 6,
+    "LAB_VALUE": 1,
+    "ANATOMY": 1
+  },
+  "entities": [
+    {
+      "text": "Acute Pancreatitis",
+      "label": "DIAGNOSIS",
+      "start": 78,
+      "end": 96,
+      "confidence": 0.95,
+      "context": "2-year-old female. Admission Diagnosis: Acute Pancreatitis secondary to Cholelithiasis (gallstones"
+    },
+    {
+      "text": "Cholelithiasis",
+      "label": "DIAGNOSIS",
+      "start": 110,
+      "end": 124,
+      "confidence": 0.95,
+      "context": "gnosis: Acute Pancreatitis secondary to Cholelithiasis (gallstones). Hospital Course: Patient"
+    },
+    {
+      "text": "gallstones",
+      "label": "DIAGNOSIS",
+      "start": 126,
+      "end": 136,
+      "confidence": 0.95,
+      "context": "ncreatitis secondary to Cholelithiasis (gallstones). Hospital Course: Patient presented wi"
+    },
+    {
+      "text": "Lipase was elevated at 1240 U/L",
+      "label": "LAB_VALUE",
+      "start": 225,
+      "end": 256,
+      "confidence": 0.95,
+      "context": "epigastric pain, nausea, and vomiting. Lipase was elevated at 1240 U/L. CT abdomen confirmed acute pancreatiti"
+    },
+    {
+      "text": "CT abdomen",
+      "label": "PROCEDURE",
+      "start": 258,
+      "end": 268,
+      "confidence": 0.95,
+      "context": "iting. Lipase was elevated at 1240 U/L. CT abdomen confirmed acute pancreatitis with perip"
+    },
+    {
+      "text": "acute pancreatitis",
+      "label": "DIAGNOSIS",
+      "start": 279,
+      "end": 297,
+      "confidence": 0.95,
+      "context": "vated at 1240 U/L. CT abdomen confirmed acute pancreatitis with peripancreatic fat stranding. Pati"
+    },
+    {
+      "text": "morphine",
+      "label": "MEDICATION",
+      "start": 379,
+      "end": 387,
+      "confidence": 0.8,
+      "context": "t was made NPO and given IV fluids with morphine for pain control. GI was consulted and"
+    },
+    {
+      "text": "cholecystectomy",
+      "label": "PROCEDURE",
+      "start": 439,
+      "end": 454,
+      "confidence": 0.95,
+      "context": "ntrol. GI was consulted and recommended cholecystectomy after pancreatitis resolves. Medication"
+    },
+    {
+      "text": "Pantoprazole 40mg",
+      "label": "MEDICATION",
+      "start": 510,
+      "end": 527,
+      "confidence": 0.95,
+      "context": "tis resolves. Medications on Discharge: Pantoprazole 40mg twice daily, Ondansetron 4mg as needed"
+    },
+    {
+      "text": "Ondansetron 4mg",
+      "label": "MEDICATION",
+      "start": 541,
+      "end": 556,
+      "confidence": 0.95,
+      "context": "scharge: Pantoprazole 40mg twice daily, Ondansetron 4mg as needed for nausea, Acetaminophen 500"
+    },
+    {
+      "text": "Acetaminophen 500mg",
+      "label": "MEDICATION",
+      "start": 579,
+      "end": 598,
+      "confidence": 0.95,
+      "context": ", Ondansetron 4mg as needed for nausea, Acetaminophen 500mg every 6 hours for pain. Procedures Perf"
+    },
+    {
+      "text": "CT abdomen",
+      "label": "PROCEDURE",
+      "start": 645,
+      "end": 655,
+      "confidence": 0.95,
+      "context": "6 hours for pain. Procedures Performed: CT abdomen and pelvis with contrast. Right upper q"
+    },
+    {
+      "text": "Right upper quadrant ultrasound",
+      "label": "PROCEDURE",
+      "start": 682,
+      "end": 713,
+      "confidence": 0.95,
+      "context": "d: CT abdomen and pelvis with contrast. Right upper quadrant ultrasound showing multiple gallstones. ERCP with"
+    },
+    {
+      "text": "Right upper",
+      "label": "ANATOMY",
+      "start": 682,
+      "end": 693,
+      "confidence": 0.95,
+      "context": "d: CT abdomen and pelvis with contrast. Right upper quadrant ultrasound showing multiple ga"
+    },
+    {
+      "text": "gallstones",
+      "label": "DIAGNOSIS",
+      "start": 731,
+      "end": 741,
+      "confidence": 0.95,
+      "context": "er quadrant ultrasound showing multiple gallstones. ERCP with sphincterotomy performed on"
+    },
+    {
+      "text": "ERCP with sphincterotomy",
+      "label": "PROCEDURE",
+      "start": 743,
+      "end": 767,
+      "confidence": 0.95,
+      "context": "ultrasound showing multiple gallstones. ERCP with sphincterotomy performed on day 3. Discharge Plan: Cle"
+    },
+    {
+      "text": "laparoscopic cholecystectomy",
+      "label": "PROCEDURE",
+      "start": 888,
+      "end": 916,
+      "confidence": 0.95,
+      "context": "llow-up with GI in 2 weeks for elective laparoscopic cholecystectomy scheduling."
+    }
+  ]
+}

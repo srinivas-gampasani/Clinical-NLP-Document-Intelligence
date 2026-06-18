@@ -1,0 +1,1048 @@
+{
+  "pipeline_run": "2026-06-18T22:38:43.268818",
+  "metrics": {
+    "total_docs": 5,
+    "successful": 5,
+    "failed": 0,
+    "total_entities": 92,
+    "total_processing_time_sec": 0.009,
+    "docs_per_second": 526.62,
+    "avg_entities_per_doc": 18.4,
+    "entity_label_counts": {
+      "DIAGNOSIS": 27,
+      "MEDICATION": 20,
+      "PROCEDURE": 24,
+      "LAB_VALUE": 8,
+      "ANATOMY": 13
+    },
+    "avg_compression_ratio": 0.734,
+    "run_timestamp": "2026-06-18T22:38:43.268818"
+  },
+  "documents": [
+    {
+      "doc_id": "DOC001",
+      "patient_id": "PT-1001",
+      "doc_type": "discharge_summary",
+      "status": "SUCCESS",
+      "processing_time_ms": 2.0,
+      "ner_result": {
+        "doc_id": "DOC001",
+        "patient_id": "PT-1001",
+        "doc_type": "discharge_summary",
+        "entity_counts": {
+          "DIAGNOSIS": 4,
+          "MEDICATION": 6,
+          "PROCEDURE": 3,
+          "LAB_VALUE": 1,
+          "ANATOMY": 1
+        },
+        "entities": [
+          {
+            "text": "Type 2 Diabetes Mellitus",
+            "label": "DIAGNOSIS",
+            "start": 119,
+            "end": 143,
+            "confidence": 0.95,
+            "context": "agnosis: The patient was diagnosed with Type 2 Diabetes Mellitus and Hypertension. A secondary finding o"
+          },
+          {
+            "text": "Hypertension",
+            "label": "DIAGNOSIS",
+            "start": 148,
+            "end": 160,
+            "confidence": 0.95,
+            "context": "nosed with Type 2 Diabetes Mellitus and Hypertension. A secondary finding of Chronic Kidney"
+          },
+          {
+            "text": "Chronic Kidney Disease Stage 3",
+            "label": "DIAGNOSIS",
+            "start": 185,
+            "end": 215,
+            "confidence": 0.95,
+            "context": "nd Hypertension. A secondary finding of Chronic Kidney Disease Stage 3 was noted during admission. Medications"
+          },
+          {
+            "text": "Metformin 1000mg",
+            "label": "MEDICATION",
+            "start": 280,
+            "end": 296,
+            "confidence": 0.95,
+            "context": "on. Medications: Patient was prescribed Metformin 1000mg twice daily, Lisinopril 10mg once daily"
+          },
+          {
+            "text": "Lisinopril 10mg",
+            "label": "MEDICATION",
+            "start": 310,
+            "end": 325,
+            "confidence": 0.95,
+            "context": "rescribed Metformin 1000mg twice daily, Lisinopril 10mg once daily, and Atorvastatin 40mg at be"
+          },
+          {
+            "text": "Atorvastatin 40mg",
+            "label": "MEDICATION",
+            "start": 342,
+            "end": 359,
+            "confidence": 0.95,
+            "context": "daily, Lisinopril 10mg once daily, and Atorvastatin 40mg at bedtime. Aspirin 81mg was continued"
+          },
+          {
+            "text": "Aspirin 81mg",
+            "label": "MEDICATION",
+            "start": 372,
+            "end": 384,
+            "confidence": 0.95,
+            "context": "aily, and Atorvastatin 40mg at bedtime. Aspirin 81mg was continued from prior regimen. Proce"
+          },
+          {
+            "text": "HbA1c blood test",
+            "label": "PROCEDURE",
+            "start": 431,
+            "end": 447,
+            "confidence": 0.95,
+            "context": "ntinued from prior regimen. Procedures: HbA1c blood test performed on admission showing 8.4%. Re"
+          },
+          {
+            "text": "Renal function panel",
+            "label": "PROCEDURE",
+            "start": 485,
+            "end": 505,
+            "confidence": 0.95,
+            "context": "st performed on admission showing 8.4%. Renal function panel completed. Echocardiogram performed sho"
+          },
+          {
+            "text": "Echocardiogram",
+            "label": "PROCEDURE",
+            "start": 517,
+            "end": 531,
+            "confidence": 0.95,
+            "context": "g 8.4%. Renal function panel completed. Echocardiogram performed showing mild left ventricular"
+          },
+          {
+            "text": "left ventricular hypertrophy",
+            "label": "DIAGNOSIS",
+            "start": 555,
+            "end": 583,
+            "confidence": 0.95,
+            "context": ". Echocardiogram performed showing mild left ventricular hypertrophy. Hospital Course: Patient was stabilize"
+          },
+          {
+            "text": "left ventricular",
+            "label": "ANATOMY",
+            "start": 555,
+            "end": 571,
+            "confidence": 0.95,
+            "context": ". Echocardiogram performed showing mild left ventricular hypertrophy. Hospital Course: Patient w"
+          },
+          {
+            "text": "insulin",
+            "label": "MEDICATION",
+            "start": 628,
+            "end": 635,
+            "confidence": 0.8,
+            "context": "pital Course: Patient was stabilized on insulin drip initially then transitioned to ora"
+          },
+          {
+            "text": "Amlodipine 5mg",
+            "label": "MEDICATION",
+            "start": 737,
+            "end": 751,
+            "confidence": 0.95,
+            "context": "ressure was controlled with addition of Amlodipine 5mg. Nephrology was consulted for CKD manag"
+          },
+          {
+            "text": "blood glucose exceeds 300 mg/dL",
+            "label": "LAB_VALUE",
+            "start": 934,
+            "end": 965,
+            "confidence": 0.95,
+            "context": "or blood glucose daily. Return to ER if blood glucose exceeds 300 mg/dL."
+          }
+        ]
+      },
+      "summary": {
+        "doc_id": "DOC001",
+        "patient_id": "PT-1001",
+        "doc_type": "discharge_summary",
+        "primary_diagnoses": [
+          "Type 2 Diabetes Mellitus",
+          "Hypertension",
+          "Chronic Kidney Disease Stage 3"
+        ],
+        "medications": [
+          "Metformin 1000mg",
+          "Lisinopril 10mg",
+          "Atorvastatin 40mg",
+          "Aspirin 81mg",
+          "insulin",
+          "Amlodipine 5mg"
+        ],
+        "procedures": [
+          "HbA1c blood test",
+          "Renal function panel",
+          "Echocardiogram"
+        ],
+        "key_findings": [
+          "Patient was stabilized on insulin drip initially then transitioned to oral medications",
+          "Blood pressure was controlled with addition of Amlodipine 5mg",
+          "Nephrology was consulted for CKD management"
+        ],
+        "action_items": [
+          "admitted on 01/10/2024",
+          "continued from prior regimen",
+          "consulted for CKD management",
+          "Follow-up with endocrinology in 2 weeks",
+          "Continue low-sodium diet"
+        ],
+        "structured_summary": "[DISCHARGE SUMMARY]\nPatient ID: PT-1001 | Date: 2024-01-15\n\nPRIMARY DIAGNOSES:\n  \u2022 Type 2 Diabetes Mellitus\n  \u2022 Hypertension\n  \u2022 Chronic Kidney Disease Stage 3\n\nMEDICATIONS:\n  \u2022 Metformin 1000mg\n  \u2022 Lisinopril 10mg\n  \u2022 Atorvastatin 40mg\n  \u2022 Aspirin 81mg\n  \u2022 insulin\n\nPROCEDURES / TESTS:\n  \u2022 HbA1c blood test\n  \u2022 Renal function panel\n  \u2022 Echocardiogram\n\nKEY FINDINGS:\n  \u2022 Patient was stabilized on insulin drip initially then transitioned to oral medications\n  \u2022 Blood pressure was controlled with addition of Amlodipine 5mg\n  \u2022 Nephrology was consulted for CKD management\n\nACTION ITEMS / PLAN:\n  \u2022 admitted on 01/10/2024\n  \u2022 continued from prior regimen\n  \u2022 consulted for CKD management",
+        "original_length": 132,
+        "summary_length": 101,
+        "compression_ratio": 0.765
+      },
+      "error": null
+    },
+    {
+      "doc_id": "DOC002",
+      "patient_id": "PT-1002",
+      "doc_type": "radiology_report",
+      "status": "SUCCESS",
+      "processing_time_ms": 1.49,
+      "ner_result": {
+        "doc_id": "DOC002",
+        "patient_id": "PT-1002",
+        "doc_type": "radiology_report",
+        "entity_counts": {
+          "DIAGNOSIS": 9,
+          "MEDICATION": 0,
+          "PROCEDURE": 6,
+          "LAB_VALUE": 0,
+          "ANATOMY": 6
+        },
+        "entities": [
+          {
+            "text": "CHEST CT",
+            "label": "PROCEDURE",
+            "start": 19,
+            "end": 27,
+            "confidence": 0.8,
+            "context": "RADIOLOGY REPORT - CHEST CT WITH CONTRAST Clinical Indication: Eval"
+          },
+          {
+            "text": "pulmonary nodule",
+            "label": "DIAGNOSIS",
+            "start": 77,
+            "end": 93,
+            "confidence": 0.95,
+            "context": "RAST Clinical Indication: Evaluation of pulmonary nodule identified on prior chest X-ray. Findin"
+          },
+          {
+            "text": "chest X-ray",
+            "label": "PROCEDURE",
+            "start": 114,
+            "end": 125,
+            "confidence": 0.95,
+            "context": "of pulmonary nodule identified on prior chest X-ray. Findings: There is a 1.2 cm spiculated"
+          },
+          {
+            "text": "right upper lobe",
+            "label": "ANATOMY",
+            "start": 180,
+            "end": 196,
+            "confidence": 0.95,
+            "context": "re is a 1.2 cm spiculated nodule in the right upper lobe, suspicious for malignancy. No mediasti"
+          },
+          {
+            "text": "malignancy",
+            "label": "DIAGNOSIS",
+            "start": 213,
+            "end": 223,
+            "confidence": 0.95,
+            "context": "in the right upper lobe, suspicious for malignancy. No mediastinal lymphadenopathy. Mild b"
+          },
+          {
+            "text": "lymphadenopathy",
+            "label": "ANATOMY",
+            "start": 240,
+            "end": 255,
+            "confidence": 0.95,
+            "context": "spicious for malignancy. No mediastinal lymphadenopathy. Mild bilateral pleural effusions noted"
+          },
+          {
+            "text": "bilateral pleural effusions",
+            "label": "DIAGNOSIS",
+            "start": 262,
+            "end": 289,
+            "confidence": 0.95,
+            "context": "y. No mediastinal lymphadenopathy. Mild bilateral pleural effusions noted. The heart appears mildly enlarge"
+          },
+          {
+            "text": "bilateral pleural",
+            "label": "ANATOMY",
+            "start": 262,
+            "end": 279,
+            "confidence": 0.95,
+            "context": "y. No mediastinal lymphadenopathy. Mild bilateral pleural effusions noted. The heart appears mild"
+          },
+          {
+            "text": "cardiomegaly",
+            "label": "DIAGNOSIS",
+            "start": 347,
+            "end": 359,
+            "confidence": 0.95,
+            "context": "appears mildly enlarged consistent with cardiomegaly. Coronary artery calcifications are pre"
+          },
+          {
+            "text": "Coronary artery",
+            "label": "ANATOMY",
+            "start": 361,
+            "end": 376,
+            "confidence": 0.95,
+            "context": "enlarged consistent with cardiomegaly. Coronary artery calcifications are present. Impression:"
+          },
+          {
+            "text": "Right upper lobe",
+            "label": "ANATOMY",
+            "start": 417,
+            "end": 433,
+            "confidence": 0.95,
+            "context": "calcifications are present. Impression: Right upper lobe pulmonary nodule measuring 1.2cm - reco"
+          },
+          {
+            "text": "pulmonary nodule",
+            "label": "DIAGNOSIS",
+            "start": 434,
+            "end": 450,
+            "confidence": 0.95,
+            "context": "e present. Impression: Right upper lobe pulmonary nodule measuring 1.2cm - recommend PET-CT scan"
+          },
+          {
+            "text": "CT scan",
+            "label": "PROCEDURE",
+            "start": 483,
+            "end": 490,
+            "confidence": 0.8,
+            "context": "nodule measuring 1.2cm - recommend PET-CT scan and pulmonology referral. Mild cardiome"
+          },
+          {
+            "text": "pulmonology referral",
+            "label": "PROCEDURE",
+            "start": 495,
+            "end": 515,
+            "confidence": 0.95,
+            "context": "uring 1.2cm - recommend PET-CT scan and pulmonology referral. Mild cardiomegaly. Bilateral pleural e"
+          },
+          {
+            "text": "cardiomegaly",
+            "label": "DIAGNOSIS",
+            "start": 522,
+            "end": 534,
+            "confidence": 0.95,
+            "context": "-CT scan and pulmonology referral. Mild cardiomegaly. Bilateral pleural effusions likely rel"
+          },
+          {
+            "text": "Bilateral pleural effusions",
+            "label": "DIAGNOSIS",
+            "start": 536,
+            "end": 563,
+            "confidence": 0.95,
+            "context": "ulmonology referral. Mild cardiomegaly. Bilateral pleural effusions likely related to heart failure. Recomm"
+          },
+          {
+            "text": "Bilateral pleural",
+            "label": "ANATOMY",
+            "start": 536,
+            "end": 553,
+            "confidence": 0.95,
+            "context": "ulmonology referral. Mild cardiomegaly. Bilateral pleural effusions likely related to heart failu"
+          },
+          {
+            "text": "heart failure",
+            "label": "DIAGNOSIS",
+            "start": 582,
+            "end": 595,
+            "confidence": 0.95,
+            "context": "ral pleural effusions likely related to heart failure. Recommendation: Urgent referral to pul"
+          },
+          {
+            "text": "CT scan",
+            "label": "PROCEDURE",
+            "start": 649,
+            "end": 656,
+            "confidence": 0.8,
+            "context": "on: Urgent referral to pulmonology. PET-CT scan recommended within 2 weeks. Cardiology"
+          },
+          {
+            "text": "Cardiology consultation",
+            "label": "PROCEDURE",
+            "start": 685,
+            "end": 708,
+            "confidence": 0.95,
+            "context": "PET-CT scan recommended within 2 weeks. Cardiology consultation for management of heart failure."
+          },
+          {
+            "text": "heart failure",
+            "label": "DIAGNOSIS",
+            "start": 727,
+            "end": 740,
+            "confidence": 0.95,
+            "context": "rdiology consultation for management of heart failure."
+          }
+        ]
+      },
+      "summary": {
+        "doc_id": "DOC002",
+        "patient_id": "PT-1002",
+        "doc_type": "radiology_report",
+        "primary_diagnoses": [
+          "pulmonary nodule",
+          "bilateral pleural effusions",
+          "cardiomegaly",
+          "heart failure"
+        ],
+        "medications": [],
+        "procedures": [
+          "CT",
+          "chest X-ray",
+          "PET-CT scan"
+        ],
+        "key_findings": [
+          "2 cm spiculated nodule in the right upper lobe, suspicious for malignancy",
+          "No mediastinal lymphadenopathy",
+          "Mild bilateral pleural effusions noted"
+        ],
+        "action_items": [
+          "recommend PET-CT scan and pulmonology referral",
+          "Recommendation: Urgent referral to pulmonology",
+          "recommended within 2 weeks",
+          "consultation for management of heart failure"
+        ],
+        "structured_summary": "[RADIOLOGY REPORT]\nPatient ID: PT-1002 | Date: 2024-01-16\n\nPRIMARY DIAGNOSES:\n  \u2022 pulmonary nodule\n  \u2022 bilateral pleural effusions\n  \u2022 cardiomegaly\n  \u2022 heart failure\n\nPROCEDURES / TESTS:\n  \u2022 CT\n  \u2022 chest X-ray\n  \u2022 PET-CT scan\n\nKEY FINDINGS:\n  \u2022 2 cm spiculated nodule in the right upper lobe, suspicious for malignancy\n  \u2022 No mediastinal lymphadenopathy\n  \u2022 Mild bilateral pleural effusions noted\n\nACTION ITEMS / PLAN:\n  \u2022 recommend PET-CT scan and pulmonology referral\n  \u2022 Recommendation: Urgent referral to pulmonology\n  \u2022 recommended within 2 weeks",
+        "original_length": 98,
+        "summary_length": 80,
+        "compression_ratio": 0.816
+      },
+      "error": null
+    },
+    {
+      "doc_id": "DOC003",
+      "patient_id": "PT-1003",
+      "doc_type": "clinical_note",
+      "status": "SUCCESS",
+      "processing_time_ms": 1.89,
+      "ner_result": {
+        "doc_id": "DOC003",
+        "patient_id": "PT-1003",
+        "doc_type": "clinical_note",
+        "entity_counts": {
+          "DIAGNOSIS": 5,
+          "MEDICATION": 5,
+          "PROCEDURE": 4,
+          "LAB_VALUE": 5,
+          "ANATOMY": 3
+        },
+        "entities": [
+          {
+            "text": "CARDIOLOGY CONSULT",
+            "label": "PROCEDURE",
+            "start": 16,
+            "end": 34,
+            "confidence": 0.95,
+            "context": "CLINICAL NOTE - CARDIOLOGY CONSULT Chief Complaint: Chest pain and shortne"
+          },
+          {
+            "text": "Coronary Artery Disease",
+            "label": "DIAGNOSIS",
+            "start": 138,
+            "end": 161,
+            "confidence": 0.95,
+            "context": "5-year-old female with known history of Coronary Artery Disease presenting with worsening chest pain ov"
+          },
+          {
+            "text": "Coronary Artery",
+            "label": "ANATOMY",
+            "start": 138,
+            "end": 153,
+            "confidence": 0.95,
+            "context": "5-year-old female with known history of Coronary Artery Disease presenting with worsening chest"
+          },
+          {
+            "text": "left arm",
+            "label": "ANATOMY",
+            "start": 255,
+            "end": 263,
+            "confidence": 0.8,
+            "context": "days. Patient reports pain radiating to left arm, rated 7/10. She has a history of Myoca"
+          },
+          {
+            "text": "Myocardial Infarction",
+            "label": "DIAGNOSIS",
+            "start": 298,
+            "end": 319,
+            "confidence": 0.95,
+            "context": "t arm, rated 7/10. She has a history of Myocardial Infarction in 2021. Current Medications: Clopidogr"
+          },
+          {
+            "text": "Clopidogrel 75mg",
+            "label": "MEDICATION",
+            "start": 350,
+            "end": 366,
+            "confidence": 0.95,
+            "context": "nfarction in 2021. Current Medications: Clopidogrel 75mg daily, Metoprolol Succinate 50mg daily,"
+          },
+          {
+            "text": "Metoprolol Succinate 50mg",
+            "label": "MEDICATION",
+            "start": 374,
+            "end": 399,
+            "confidence": 0.95,
+            "context": "nt Medications: Clopidogrel 75mg daily, Metoprolol Succinate 50mg daily, Nitroglycerin PRN, Rosuvastatin"
+          },
+          {
+            "text": "Nitroglycerin",
+            "label": "MEDICATION",
+            "start": 407,
+            "end": 420,
+            "confidence": 0.95,
+            "context": "daily, Metoprolol Succinate 50mg daily, Nitroglycerin PRN, Rosuvastatin 20mg at bedtime. Phys"
+          },
+          {
+            "text": "Rosuvastatin 20mg",
+            "label": "MEDICATION",
+            "start": 426,
+            "end": 443,
+            "confidence": 0.95,
+            "context": "uccinate 50mg daily, Nitroglycerin PRN, Rosuvastatin 20mg at bedtime. Physical Examination: BP 14"
+          },
+          {
+            "text": "BP 145/90 mmHg",
+            "label": "LAB_VALUE",
+            "start": 478,
+            "end": 492,
+            "confidence": 0.95,
+            "context": "20mg at bedtime. Physical Examination: BP 145/90 mmHg, HR 88 bpm, SpO2 96%. Mild crackles in"
+          },
+          {
+            "text": "HR 88 bpm",
+            "label": "LAB_VALUE",
+            "start": 494,
+            "end": 503,
+            "confidence": 0.95,
+            "context": ". Physical Examination: BP 145/90 mmHg, HR 88 bpm, SpO2 96%. Mild crackles in bilateral l"
+          },
+          {
+            "text": "SpO2 96%",
+            "label": "LAB_VALUE",
+            "start": 505,
+            "end": 513,
+            "confidence": 0.8,
+            "context": "Examination: BP 145/90 mmHg, HR 88 bpm, SpO2 96%. Mild crackles in bilateral lung bases."
+          },
+          {
+            "text": "bilateral lung bases",
+            "label": "ANATOMY",
+            "start": 532,
+            "end": 552,
+            "confidence": 0.95,
+            "context": ", HR 88 bpm, SpO2 96%. Mild crackles in bilateral lung bases. Diagnostic Tests: Troponin I: 0.08 ng/"
+          },
+          {
+            "text": "Troponin I: 0.08 ng/mL",
+            "label": "LAB_VALUE",
+            "start": 572,
+            "end": 594,
+            "confidence": 0.95,
+            "context": "bilateral lung bases. Diagnostic Tests: Troponin I: 0.08 ng/mL (elevated). EKG showing ST depression i"
+          },
+          {
+            "text": "EKG",
+            "label": "PROCEDURE",
+            "start": 607,
+            "end": 610,
+            "confidence": 0.8,
+            "context": "sts: Troponin I: 0.08 ng/mL (elevated). EKG showing ST depression in leads V4-V6. E"
+          },
+          {
+            "text": "Echocardiogram",
+            "label": "PROCEDURE",
+            "start": 649,
+            "end": 663,
+            "confidence": 0.95,
+            "context": "G showing ST depression in leads V4-V6. Echocardiogram showing EF 45%, mild mitral regurgitati"
+          },
+          {
+            "text": "EF 45%",
+            "label": "LAB_VALUE",
+            "start": 672,
+            "end": 678,
+            "confidence": 0.8,
+            "context": "in leads V4-V6. Echocardiogram showing EF 45%, mild mitral regurgitation. Assessment"
+          },
+          {
+            "text": "mitral regurgitation",
+            "label": "DIAGNOSIS",
+            "start": 685,
+            "end": 705,
+            "confidence": 0.95,
+            "context": "V6. Echocardiogram showing EF 45%, mild mitral regurgitation. Assessment and Plan: Non-ST Elevation"
+          },
+          {
+            "text": "Myocardial Infarction",
+            "label": "DIAGNOSIS",
+            "start": 745,
+            "end": 766,
+            "confidence": 0.95,
+            "context": ". Assessment and Plan: Non-ST Elevation Myocardial Infarction (NSTEMI). Admit to cardiac care unit. S"
+          },
+          {
+            "text": "NSTEMI",
+            "label": "DIAGNOSIS",
+            "start": 768,
+            "end": 774,
+            "confidence": 0.8,
+            "context": "Non-ST Elevation Myocardial Infarction (NSTEMI). Admit to cardiac care unit. Start Hep"
+          },
+          {
+            "text": "Heparin",
+            "label": "MEDICATION",
+            "start": 811,
+            "end": 818,
+            "confidence": 0.8,
+            "context": "EMI). Admit to cardiac care unit. Start Heparin drip. Cardiology recommends urgent card"
+          },
+          {
+            "text": "cardiac catheterization",
+            "label": "PROCEDURE",
+            "start": 854,
+            "end": 877,
+            "confidence": 0.95,
+            "context": "arin drip. Cardiology recommends urgent cardiac catheterization. Continue dual antiplatelet therapy."
+          }
+        ]
+      },
+      "summary": {
+        "doc_id": "DOC003",
+        "patient_id": "PT-1003",
+        "doc_type": "clinical_note",
+        "primary_diagnoses": [
+          "Coronary Artery Disease",
+          "Myocardial Infarction",
+          "Non-ST Elevation Myocardial Infarction",
+          "NSTEMI"
+        ],
+        "medications": [
+          "Clopidogrel 75mg",
+          "Metoprolol Succinate 50mg",
+          "Nitroglycerin",
+          "Rosuvastatin 20mg",
+          "Heparin"
+        ],
+        "procedures": [
+          "EKG",
+          "Echocardiogram",
+          "cardiac catheterization"
+        ],
+        "key_findings": [
+          "Non-ST Elevation Myocardial Infarction (NSTEMI)",
+          "Admit to cardiac care unit",
+          "Cardiology recommends urgent cardiac catheterization"
+        ],
+        "action_items": [
+          "Admit to cardiac care unit",
+          "Start Heparin drip",
+          "recommends urgent cardiac catheterization",
+          "Continue dual antiplatelet therapy"
+        ],
+        "structured_summary": "[CLINICAL NOTE]\nPatient ID: PT-1003 | Date: 2024-01-17\n\nPRIMARY DIAGNOSES:\n  \u2022 Coronary Artery Disease\n  \u2022 Myocardial Infarction\n  \u2022 Non-ST Elevation Myocardial Infarction\n  \u2022 NSTEMI\n\nMEDICATIONS:\n  \u2022 Clopidogrel 75mg\n  \u2022 Metoprolol Succinate 50mg\n  \u2022 Nitroglycerin\n  \u2022 Rosuvastatin 20mg\n  \u2022 Heparin\n\nPROCEDURES / TESTS:\n  \u2022 EKG\n  \u2022 Echocardiogram\n  \u2022 cardiac catheterization\n\nKEY FINDINGS:\n  \u2022 Non-ST Elevation Myocardial Infarction (NSTEMI)\n  \u2022 Admit to cardiac care unit\n  \u2022 Cardiology recommends urgent cardiac catheterization\n\nACTION ITEMS / PLAN:\n  \u2022 Admit to cardiac care unit\n  \u2022 Start Heparin drip\n  \u2022 recommends urgent cardiac catheterization",
+        "original_length": 128,
+        "summary_length": 88,
+        "compression_ratio": 0.688
+      },
+      "error": null
+    },
+    {
+      "doc_id": "DOC004",
+      "patient_id": "PT-1004",
+      "doc_type": "discharge_summary",
+      "status": "SUCCESS",
+      "processing_time_ms": 1.95,
+      "ner_result": {
+        "doc_id": "DOC004",
+        "patient_id": "PT-1004",
+        "doc_type": "discharge_summary",
+        "entity_counts": {
+          "DIAGNOSIS": 5,
+          "MEDICATION": 4,
+          "PROCEDURE": 6,
+          "LAB_VALUE": 1,
+          "ANATOMY": 1
+        },
+        "entities": [
+          {
+            "text": "Acute Pancreatitis",
+            "label": "DIAGNOSIS",
+            "start": 78,
+            "end": 96,
+            "confidence": 0.95,
+            "context": "2-year-old female. Admission Diagnosis: Acute Pancreatitis secondary to Cholelithiasis (gallstones"
+          },
+          {
+            "text": "Cholelithiasis",
+            "label": "DIAGNOSIS",
+            "start": 110,
+            "end": 124,
+            "confidence": 0.95,
+            "context": "gnosis: Acute Pancreatitis secondary to Cholelithiasis (gallstones). Hospital Course: Patient"
+          },
+          {
+            "text": "gallstones",
+            "label": "DIAGNOSIS",
+            "start": 126,
+            "end": 136,
+            "confidence": 0.95,
+            "context": "ncreatitis secondary to Cholelithiasis (gallstones). Hospital Course: Patient presented wi"
+          },
+          {
+            "text": "Lipase was elevated at 1240 U/L",
+            "label": "LAB_VALUE",
+            "start": 225,
+            "end": 256,
+            "confidence": 0.95,
+            "context": "epigastric pain, nausea, and vomiting. Lipase was elevated at 1240 U/L. CT abdomen confirmed acute pancreatiti"
+          },
+          {
+            "text": "CT abdomen",
+            "label": "PROCEDURE",
+            "start": 258,
+            "end": 268,
+            "confidence": 0.95,
+            "context": "iting. Lipase was elevated at 1240 U/L. CT abdomen confirmed acute pancreatitis with perip"
+          },
+          {
+            "text": "acute pancreatitis",
+            "label": "DIAGNOSIS",
+            "start": 279,
+            "end": 297,
+            "confidence": 0.95,
+            "context": "vated at 1240 U/L. CT abdomen confirmed acute pancreatitis with peripancreatic fat stranding. Pati"
+          },
+          {
+            "text": "morphine",
+            "label": "MEDICATION",
+            "start": 379,
+            "end": 387,
+            "confidence": 0.8,
+            "context": "t was made NPO and given IV fluids with morphine for pain control. GI was consulted and"
+          },
+          {
+            "text": "cholecystectomy",
+            "label": "PROCEDURE",
+            "start": 439,
+            "end": 454,
+            "confidence": 0.95,
+            "context": "ntrol. GI was consulted and recommended cholecystectomy after pancreatitis resolves. Medication"
+          },
+          {
+            "text": "Pantoprazole 40mg",
+            "label": "MEDICATION",
+            "start": 510,
+            "end": 527,
+            "confidence": 0.95,
+            "context": "tis resolves. Medications on Discharge: Pantoprazole 40mg twice daily, Ondansetron 4mg as needed"
+          },
+          {
+            "text": "Ondansetron 4mg",
+            "label": "MEDICATION",
+            "start": 541,
+            "end": 556,
+            "confidence": 0.95,
+            "context": "scharge: Pantoprazole 40mg twice daily, Ondansetron 4mg as needed for nausea, Acetaminophen 500"
+          },
+          {
+            "text": "Acetaminophen 500mg",
+            "label": "MEDICATION",
+            "start": 579,
+            "end": 598,
+            "confidence": 0.95,
+            "context": ", Ondansetron 4mg as needed for nausea, Acetaminophen 500mg every 6 hours for pain. Procedures Perf"
+          },
+          {
+            "text": "CT abdomen",
+            "label": "PROCEDURE",
+            "start": 645,
+            "end": 655,
+            "confidence": 0.95,
+            "context": "6 hours for pain. Procedures Performed: CT abdomen and pelvis with contrast. Right upper q"
+          },
+          {
+            "text": "Right upper quadrant ultrasound",
+            "label": "PROCEDURE",
+            "start": 682,
+            "end": 713,
+            "confidence": 0.95,
+            "context": "d: CT abdomen and pelvis with contrast. Right upper quadrant ultrasound showing multiple gallstones. ERCP with"
+          },
+          {
+            "text": "Right upper",
+            "label": "ANATOMY",
+            "start": 682,
+            "end": 693,
+            "confidence": 0.95,
+            "context": "d: CT abdomen and pelvis with contrast. Right upper quadrant ultrasound showing multiple ga"
+          },
+          {
+            "text": "gallstones",
+            "label": "DIAGNOSIS",
+            "start": 731,
+            "end": 741,
+            "confidence": 0.95,
+            "context": "er quadrant ultrasound showing multiple gallstones. ERCP with sphincterotomy performed on"
+          },
+          {
+            "text": "ERCP with sphincterotomy",
+            "label": "PROCEDURE",
+            "start": 743,
+            "end": 767,
+            "confidence": 0.95,
+            "context": "ultrasound showing multiple gallstones. ERCP with sphincterotomy performed on day 3. Discharge Plan: Cle"
+          },
+          {
+            "text": "laparoscopic cholecystectomy",
+            "label": "PROCEDURE",
+            "start": 888,
+            "end": 916,
+            "confidence": 0.95,
+            "context": "llow-up with GI in 2 weeks for elective laparoscopic cholecystectomy scheduling."
+          }
+        ]
+      },
+      "summary": {
+        "doc_id": "DOC004",
+        "patient_id": "PT-1004",
+        "doc_type": "discharge_summary",
+        "primary_diagnoses": [
+          "Acute Pancreatitis",
+          "Cholelithiasis"
+        ],
+        "medications": [
+          "morphine",
+          "Pantoprazole 40mg",
+          "Ondansetron 4mg",
+          "Acetaminophen 500mg"
+        ],
+        "procedures": [
+          "CT abdomen",
+          "cholecystectomy",
+          "ultrasound",
+          "ERCP with sphincterotomy",
+          "laparoscopic cholecystectomy"
+        ],
+        "key_findings": [
+          "Patient presented with severe epigastric pain, nausea, and vomiting",
+          "Lipase was elevated at 1240 U/L",
+          "CT abdomen confirmed acute pancreatitis with peripancreatic fat stranding"
+        ],
+        "action_items": [
+          "consulted and recommended cholecystectomy after pancreatitis resolves",
+          "Follow-up with GI in 2 weeks for elective laparoscopic cholecystectomy scheduling"
+        ],
+        "structured_summary": "[DISCHARGE SUMMARY]\nPatient ID: PT-1004 | Date: 2024-01-18\n\nPRIMARY DIAGNOSES:\n  \u2022 Acute Pancreatitis\n  \u2022 Cholelithiasis\n\nMEDICATIONS:\n  \u2022 morphine\n  \u2022 Pantoprazole 40mg\n  \u2022 Ondansetron 4mg\n  \u2022 Acetaminophen 500mg\n\nPROCEDURES / TESTS:\n  \u2022 CT abdomen\n  \u2022 cholecystectomy\n  \u2022 ultrasound\n  \u2022 ERCP with sphincterotomy\n\nKEY FINDINGS:\n  \u2022 Patient presented with severe epigastric pain, nausea, and vomiting\n  \u2022 Lipase was elevated at 1240 U/L\n  \u2022 CT abdomen confirmed acute pancreatitis with peripancreatic fat stranding\n\nACTION ITEMS / PLAN:\n  \u2022 consulted and recommended cholecystectomy after pancreatitis resolves\n  \u2022 Follow-up with GI in 2 weeks for elective laparoscopic cholecystectomy scheduling",
+        "original_length": 126,
+        "summary_length": 94,
+        "compression_ratio": 0.746
+      },
+      "error": null
+    },
+    {
+      "doc_id": "DOC005",
+      "patient_id": "PT-1005",
+      "doc_type": "clinical_note",
+      "status": "SUCCESS",
+      "processing_time_ms": 1.86,
+      "ner_result": {
+        "doc_id": "DOC005",
+        "patient_id": "PT-1005",
+        "doc_type": "clinical_note",
+        "entity_counts": {
+          "DIAGNOSIS": 4,
+          "MEDICATION": 5,
+          "PROCEDURE": 5,
+          "LAB_VALUE": 1,
+          "ANATOMY": 2
+        },
+        "entities": [
+          {
+            "text": "Non-Small Cell Lung Cancer",
+            "label": "DIAGNOSIS",
+            "start": 78,
+            "end": 104,
+            "confidence": 0.95,
+            "context": "rt K., 71-year-old male with Stage IIIB Non-Small Cell Lung Cancer (NSCLC). Treatment: Patient is currentl"
+          },
+          {
+            "text": "NSCLC",
+            "label": "DIAGNOSIS",
+            "start": 106,
+            "end": 111,
+            "confidence": 0.8,
+            "context": "Stage IIIB Non-Small Cell Lung Cancer (NSCLC). Treatment: Patient is currently on Cy"
+          },
+          {
+            "text": "chemotherapy",
+            "label": "PROCEDURE",
+            "start": 187,
+            "end": 199,
+            "confidence": 0.95,
+            "context": "n Cycle 4 of Carboplatin and Paclitaxel chemotherapy with concurrent radiation therapy to th"
+          },
+          {
+            "text": "radiation therapy",
+            "label": "PROCEDURE",
+            "start": 216,
+            "end": 233,
+            "confidence": 0.95,
+            "context": "Paclitaxel chemotherapy with concurrent radiation therapy to the right lung. Response Assessment:"
+          },
+          {
+            "text": "right lung",
+            "label": "ANATOMY",
+            "start": 241,
+            "end": 251,
+            "confidence": 0.95,
+            "context": "ith concurrent radiation therapy to the right lung. Response Assessment: Most recent PET-C"
+          },
+          {
+            "text": "PET-CT",
+            "label": "PROCEDURE",
+            "start": 286,
+            "end": 292,
+            "confidence": 0.8,
+            "context": "lung. Response Assessment: Most recent PET-CT shows partial response with 30% reducti"
+          },
+          {
+            "text": "30% reduction",
+            "label": "LAB_VALUE",
+            "start": 321,
+            "end": 334,
+            "confidence": 0.95,
+            "context": "cent PET-CT shows partial response with 30% reduction in primary tumor size. No new metastati"
+          },
+          {
+            "text": "metastatic lesions",
+            "label": "DIAGNOSIS",
+            "start": 365,
+            "end": 383,
+            "confidence": 0.95,
+            "context": "reduction in primary tumor size. No new metastatic lesions. Side Effects: Grade 2 peripheral neuro"
+          },
+          {
+            "text": "peripheral neuropathy",
+            "label": "DIAGNOSIS",
+            "start": 407,
+            "end": 428,
+            "confidence": 0.95,
+            "context": "tastatic lesions. Side Effects: Grade 2 peripheral neuropathy in bilateral feet. Mild fatigue. No sig"
+          },
+          {
+            "text": "bilateral feet",
+            "label": "ANATOMY",
+            "start": 432,
+            "end": 446,
+            "confidence": 0.95,
+            "context": "fects: Grade 2 peripheral neuropathy in bilateral feet. Mild fatigue. No significant nausea wi"
+          },
+          {
+            "text": "Carboplatin AUC 5",
+            "label": "MEDICATION",
+            "start": 530,
+            "end": 547,
+            "confidence": 0.95,
+            "context": "urrent antiemetic regimen. Medications: Carboplatin AUC 5, Paclitaxel 175 mg/m2 every 21 days. On"
+          },
+          {
+            "text": "Paclitaxel 175 mg/m2",
+            "label": "MEDICATION",
+            "start": 549,
+            "end": 569,
+            "confidence": 0.95,
+            "context": "egimen. Medications: Carboplatin AUC 5, Paclitaxel 175 mg/m2 every 21 days. Ondansetron 8mg before c"
+          },
+          {
+            "text": "Ondansetron 8mg",
+            "label": "MEDICATION",
+            "start": 585,
+            "end": 600,
+            "confidence": 0.95,
+            "context": "5, Paclitaxel 175 mg/m2 every 21 days. Ondansetron 8mg before chemotherapy. Dexamethasone 4mg"
+          },
+          {
+            "text": "chemotherapy",
+            "label": "PROCEDURE",
+            "start": 608,
+            "end": 620,
+            "confidence": 0.95,
+            "context": "2 every 21 days. Ondansetron 8mg before chemotherapy. Dexamethasone 4mg twice daily on treat"
+          },
+          {
+            "text": "Dexamethasone 4mg",
+            "label": "MEDICATION",
+            "start": 622,
+            "end": 639,
+            "confidence": 0.95,
+            "context": "s. Ondansetron 8mg before chemotherapy. Dexamethasone 4mg twice daily on treatment days. Gabapent"
+          },
+          {
+            "text": "Gabapentin 300mg",
+            "label": "MEDICATION",
+            "start": 671,
+            "end": 687,
+            "confidence": 0.95,
+            "context": "sone 4mg twice daily on treatment days. Gabapentin 300mg three times daily for neuropathy. Plan:"
+          },
+          {
+            "text": "chemotherapy",
+            "label": "PROCEDURE",
+            "start": 745,
+            "end": 757,
+            "confidence": 0.95,
+            "context": "for neuropathy. Plan: Continue current chemotherapy regimen. Neurologic assessment next cyc"
+          }
+        ]
+      },
+      "summary": {
+        "doc_id": "DOC005",
+        "patient_id": "PT-1005",
+        "doc_type": "clinical_note",
+        "primary_diagnoses": [
+          "Non-Small Cell Lung Cancer",
+          "NSCLC",
+          "peripheral neuropathy"
+        ],
+        "medications": [
+          "Carboplatin",
+          "Paclitaxel",
+          "Paclitaxel 175 mg",
+          "Ondansetron 8mg",
+          "Dexamethasone 4mg",
+          "Gabapentin 300mg"
+        ],
+        "procedures": [
+          "chemotherapy",
+          "radiation therapy",
+          "PET-CT"
+        ],
+        "key_findings": [
+          "Most recent PET-CT shows partial response with 30% reduction in primary tumor size",
+          "No new metastatic lesions"
+        ],
+        "action_items": [
+          "Continue current chemotherapy regimen",
+          "Repeat imaging after Cycle 6"
+        ],
+        "structured_summary": "[CLINICAL NOTE]\nPatient ID: PT-1005 | Date: 2024-01-19\n\nPRIMARY DIAGNOSES:\n  \u2022 Non-Small Cell Lung Cancer\n  \u2022 NSCLC\n  \u2022 peripheral neuropathy\n\nMEDICATIONS:\n  \u2022 Carboplatin\n  \u2022 Paclitaxel\n  \u2022 Paclitaxel 175 mg\n  \u2022 Ondansetron 8mg\n  \u2022 Dexamethasone 4mg\n\nPROCEDURES / TESTS:\n  \u2022 chemotherapy\n  \u2022 radiation therapy\n  \u2022 PET-CT\n\nKEY FINDINGS:\n  \u2022 Most recent PET-CT shows partial response with 30% reduction in primary tumor size\n  \u2022 No new metastatic lesions\n\nACTION ITEMS / PLAN:\n  \u2022 Continue current chemotherapy regimen\n  \u2022 Repeat imaging after Cycle 6",
+        "original_length": 124,
+        "summary_length": 81,
+        "compression_ratio": 0.653
+      },
+      "error": null
+    }
+  ]
+}

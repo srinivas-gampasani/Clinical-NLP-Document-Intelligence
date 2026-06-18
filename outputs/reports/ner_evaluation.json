@@ -1,0 +1,27 @@
+{
+  "DIAGNOSIS": {
+    "precision": 0.6296,
+    "recall": 0.9444,
+    "f1": 0.7556,
+    "true_positives": 17,
+    "false_positives": 10,
+    "false_negatives": 1
+  },
+  "MEDICATION": {
+    "precision": 0.95,
+    "recall": 1.0,
+    "f1": 0.9744,
+    "true_positives": 19,
+    "false_positives": 1,
+    "false_negatives": 0
+  },
+  "PROCEDURE": {
+    "precision": 0.8333,
+    "recall": 1.0,
+    "f1": 0.9091,
+    "true_positives": 20,
+    "false_positives": 4,
+    "false_negatives": 0
+  },
+  "macro_f1": 0.8797
+}

@@ -1,0 +1,190 @@
+{
+  "doc_id": "DOC003",
+  "patient_id": "PT-1003",
+  "doc_type": "clinical_note",
+  "entity_counts": {
+    "DIAGNOSIS": 5,
+    "MEDICATION": 5,
+    "PROCEDURE": 4,
+    "LAB_VALUE": 5,
+    "ANATOMY": 3
+  },
+  "entities": [
+    {
+      "text": "CARDIOLOGY CONSULT",
+      "label": "PROCEDURE",
+      "start": 16,
+      "end": 34,
+      "confidence": 0.95,
+      "context": "CLINICAL NOTE - CARDIOLOGY CONSULT Chief Complaint: Chest pain and shortne"
+    },
+    {
+      "text": "Coronary Artery Disease",
+      "label": "DIAGNOSIS",
+      "start": 138,
+      "end": 161,
+      "confidence": 0.95,
+      "context": "5-year-old female with known history of Coronary Artery Disease presenting with worsening chest pain ov"
+    },
+    {
+      "text": "Coronary Artery",
+      "label": "ANATOMY",
+      "start": 138,
+      "end": 153,
+      "confidence": 0.95,
+      "context": "5-year-old female with known history of Coronary Artery Disease presenting with worsening chest"
+    },
+    {
+      "text": "left arm",
+      "label": "ANATOMY",
+      "start": 255,
+      "end": 263,
+      "confidence": 0.8,
+      "context": "days. Patient reports pain radiating to left arm, rated 7/10. She has a history of Myoca"
+    },
+    {
+      "text": "Myocardial Infarction",
+      "label": "DIAGNOSIS",
+      "start": 298,
+      "end": 319,
+      "confidence": 0.95,
+      "context": "t arm, rated 7/10. She has a history of Myocardial Infarction in 2021. Current Medications: Clopidogr"
+    },
+    {
+      "text": "Clopidogrel 75mg",
+      "label": "MEDICATION",
+      "start": 350,
+      "end": 366,
+      "confidence": 0.95,
+      "context": "nfarction in 2021. Current Medications: Clopidogrel 75mg daily, Metoprolol Succinate 50mg daily,"
+    },
+    {
+      "text": "Metoprolol Succinate 50mg",
+      "label": "MEDICATION",
+      "start": 374,
+      "end": 399,
+      "confidence": 0.95,
+      "context": "nt Medications: Clopidogrel 75mg daily, Metoprolol Succinate 50mg daily, Nitroglycerin PRN, Rosuvastatin"
+    },
+    {
+      "text": "Nitroglycerin",
+      "label": "MEDICATION",
+      "start": 407,
+      "end": 420,
+      "confidence": 0.95,
+      "context": "daily, Metoprolol Succinate 50mg daily, Nitroglycerin PRN, Rosuvastatin 20mg at bedtime. Phys"
+    },
+    {
+      "text": "Rosuvastatin 20mg",
+      "label": "MEDICATION",
+      "start": 426,
+      "end": 443,
+      "confidence": 0.95,
+      "context": "uccinate 50mg daily, Nitroglycerin PRN, Rosuvastatin 20mg at bedtime. Physical Examination: BP 14"
+    },
+    {
+      "text": "BP 145/90 mmHg",
+      "label": "LAB_VALUE",
+      "start": 478,
+      "end": 492,
+      "confidence": 0.95,
+      "context": "20mg at bedtime. Physical Examination: BP 145/90 mmHg, HR 88 bpm, SpO2 96%. Mild crackles in"
+    },
+    {
+      "text": "HR 88 bpm",
+      "label": "LAB_VALUE",
+      "start": 494,
+      "end": 503,
+      "confidence": 0.95,
+      "context": ". Physical Examination: BP 145/90 mmHg, HR 88 bpm, SpO2 96%. Mild crackles in bilateral l"
+    },
+    {
+      "text": "SpO2 96%",
+      "label": "LAB_VALUE",
+      "start": 505,
+      "end": 513,
+      "confidence": 0.8,
+      "context": "Examination: BP 145/90 mmHg, HR 88 bpm, SpO2 96%. Mild crackles in bilateral lung bases."
+    },
+    {
+      "text": "bilateral lung bases",
+      "label": "ANATOMY",
+      "start": 532,
+      "end": 552,
+      "confidence": 0.95,
+      "context": ", HR 88 bpm, SpO2 96%. Mild crackles in bilateral lung bases. Diagnostic Tests: Troponin I: 0.08 ng/"
+    },
+    {
+      "text": "Troponin I: 0.08 ng/mL",
+      "label": "LAB_VALUE",
+      "start": 572,
+      "end": 594,
+      "confidence": 0.95,
+      "context": "bilateral lung bases. Diagnostic Tests: Troponin I: 0.08 ng/mL (elevated). EKG showing ST depression i"
+    },
+    {
+      "text": "EKG",
+      "label": "PROCEDURE",
+      "start": 607,
+      "end": 610,
+      "confidence": 0.8,
+      "context": "sts: Troponin I: 0.08 ng/mL (elevated). EKG showing ST depression in leads V4-V6. E"
+    },
+    {
+      "text": "Echocardiogram",
+      "label": "PROCEDURE",
+      "start": 649,
+      "end": 663,
+      "confidence": 0.95,
+      "context": "G showing ST depression in leads V4-V6. Echocardiogram showing EF 45%, mild mitral regurgitati"
+    },
+    {
+      "text": "EF 45%",
+      "label": "LAB_VALUE",
+      "start": 672,
+      "end": 678,
+      "confidence": 0.8,
+      "context": "in leads V4-V6. Echocardiogram showing EF 45%, mild mitral regurgitation. Assessment"
+    },
+    {
+      "text": "mitral regurgitation",
+      "label": "DIAGNOSIS",
+      "start": 685,
+      "end": 705,
+      "confidence": 0.95,
+      "context": "V6. Echocardiogram showing EF 45%, mild mitral regurgitation. Assessment and Plan: Non-ST Elevation"
+    },
+    {
+      "text": "Myocardial Infarction",
+      "label": "DIAGNOSIS",
+      "start": 745,
+      "end": 766,
+      "confidence": 0.95,
+      "context": ". Assessment and Plan: Non-ST Elevation Myocardial Infarction (NSTEMI). Admit to cardiac care unit. S"
+    },
+    {
+      "text": "NSTEMI",
+      "label": "DIAGNOSIS",
+      "start": 768,
+      "end": 774,
+      "confidence": 0.8,
+      "context": "Non-ST Elevation Myocardial Infarction (NSTEMI). Admit to cardiac care unit. Start Hep"
+    },
+    {
+      "text": "Heparin",
+      "label": "MEDICATION",
+      "start": 811,
+      "end": 818,
+      "confidence": 0.8,
+      "context": "EMI). Admit to cardiac care unit. Start Heparin drip. Cardiology recommends urgent card"
+    },
+    {
+      "text": "cardiac catheterization",
+      "label": "PROCEDURE",
+      "start": 854,
+      "end": 877,
+      "confidence": 0.95,
+      "context": "arin drip. Cardiology recommends urgent cardiac catheterization. Continue dual antiplatelet therapy."
+    }
+  ]
+}

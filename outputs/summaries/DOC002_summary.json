@@ -1,0 +1,32 @@
+{
+  "doc_id": "DOC002",
+  "patient_id": "PT-1002",
+  "doc_type": "radiology_report",
+  "primary_diagnoses": [
+    "pulmonary nodule",
+    "bilateral pleural effusions",
+    "cardiomegaly",
+    "heart failure"
+  ],
+  "medications": [],
+  "procedures": [
+    "CT",
+    "chest X-ray",
+    "PET-CT scan"
+  ],
+  "key_findings": [
+    "2 cm spiculated nodule in the right upper lobe, suspicious for malignancy",
+    "No mediastinal lymphadenopathy",
+    "Mild bilateral pleural effusions noted"
+  ],
+  "action_items": [
+    "recommend PET-CT scan and pulmonology referral",
+    "Recommendation: Urgent referral to pulmonology",
+    "recommended within 2 weeks",
+    "consultation for management of heart failure"
+  ],
+  "structured_summary": "[RADIOLOGY REPORT]\nPatient ID: PT-1002 | Date: 2024-01-16\n\nPRIMARY DIAGNOSES:\n  \u2022 pulmonary nodule\n  \u2022 bilateral pleural effusions\n  \u2022 cardiomegaly\n  \u2022 heart failure\n\nPROCEDURES / TESTS:\n  \u2022 CT\n  \u2022 chest X-ray\n  \u2022 PET-CT scan\n\nKEY FINDINGS:\n  \u2022 2 cm spiculated nodule in the right upper lobe, suspicious for malignancy\n  \u2022 No mediastinal lymphadenopathy\n  \u2022 Mild bilateral pleural effusions noted\n\nACTION ITEMS / PLAN:\n  \u2022 recommend PET-CT scan and pulmonology referral\n  \u2022 Recommendation: Urgent referral to pulmonology\n  \u2022 recommended within 2 weeks",
+  "original_length": 98,
+  "summary_length": 80,
+  "compression_ratio": 0.816
+}

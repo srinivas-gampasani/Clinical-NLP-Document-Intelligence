@@ -1,0 +1,37 @@
+[
+  {
+    "doc_id": "DOC001",
+    "type": "discharge_summary",
+    "patient_id": "PT-1001",
+    "date": "2024-01-15",
+    "text": "DISCHARGE SUMMARY\nPatient: John D., 67-year-old male admitted on 01/10/2024.\nDiagnosis: The patient was diagnosed with Type 2 Diabetes Mellitus and Hypertension. A secondary finding of Chronic Kidney Disease Stage 3 was noted during admission.\nMedications: Patient was prescribed Metformin 1000mg twice daily, Lisinopril 10mg once daily, and Atorvastatin 40mg at bedtime. Aspirin 81mg was continued from prior regimen.\nProcedures: HbA1c blood test performed on admission showing 8.4%. Renal function panel completed. Echocardiogram performed showing mild left ventricular hypertrophy.\nHospital Course: Patient was stabilized on insulin drip initially then transitioned to oral medications. Blood pressure was controlled with addition of Amlodipine 5mg. Nephrology was consulted for CKD management.\nDischarge Instructions: Follow-up with endocrinology in 2 weeks. Continue low-sodium diet. Monitor blood glucose daily. Return to ER if blood glucose exceeds 300 mg/dL."
+  },
+  {
+    "doc_id": "DOC002",
+    "type": "radiology_report",
+    "patient_id": "PT-1002",
+    "date": "2024-01-16",
+    "text": "RADIOLOGY REPORT - CHEST CT WITH CONTRAST\nClinical Indication: Evaluation of pulmonary nodule identified on prior chest X-ray.\nFindings: There is a 1.2 cm spiculated nodule in the right upper lobe, suspicious for malignancy. No mediastinal lymphadenopathy. Mild bilateral pleural effusions noted. The heart appears mildly enlarged consistent with cardiomegaly. Coronary artery calcifications are present.\nImpression: Right upper lobe pulmonary nodule measuring 1.2cm - recommend PET-CT scan and pulmonology referral. Mild cardiomegaly. Bilateral pleural effusions likely related to heart failure.\nRecommendation: Urgent referral to pulmonology. PET-CT scan recommended within 2 weeks. Cardiology consultation for management of heart failure."
+  },
+  {
+    "doc_id": "DOC003",
+    "type": "clinical_note",
+    "patient_id": "PT-1003",
+    "date": "2024-01-17",
+    "text": "CLINICAL NOTE - CARDIOLOGY CONSULT\nChief Complaint: Chest pain and shortness of breath.\nHistory: 55-year-old female with known history of Coronary Artery Disease presenting with worsening chest pain over the past 3 days. Patient reports pain radiating to left arm, rated 7/10. She has a history of Myocardial Infarction in 2021.\nCurrent Medications: Clopidogrel 75mg daily, Metoprolol Succinate 50mg daily, Nitroglycerin PRN, Rosuvastatin 20mg at bedtime.\nPhysical Examination: BP 145/90 mmHg, HR 88 bpm, SpO2 96%. Mild crackles in bilateral lung bases.\nDiagnostic Tests: Troponin I: 0.08 ng/mL (elevated). EKG showing ST depression in leads V4-V6. Echocardiogram showing EF 45%, mild mitral regurgitation.\nAssessment and Plan: Non-ST Elevation Myocardial Infarction (NSTEMI). Admit to cardiac care unit. Start Heparin drip. Cardiology recommends urgent cardiac catheterization. Continue dual antiplatelet therapy."
+  },
+  {
+    "doc_id": "DOC004",
+    "type": "discharge_summary",
+    "patient_id": "PT-1004",
+    "date": "2024-01-18",
+    "text": "DISCHARGE SUMMARY\nPatient: Maria S., 42-year-old female.\nAdmission Diagnosis: Acute Pancreatitis secondary to Cholelithiasis (gallstones).\nHospital Course: Patient presented with severe epigastric pain, nausea, and vomiting. Lipase was elevated at 1240 U/L. CT abdomen confirmed acute pancreatitis with peripancreatic fat stranding. Patient was made NPO and given IV fluids with morphine for pain control. GI was consulted and recommended cholecystectomy after pancreatitis resolves.\nMedications on Discharge: Pantoprazole 40mg twice daily, Ondansetron 4mg as needed for nausea, Acetaminophen 500mg every 6 hours for pain.\nProcedures Performed: CT abdomen and pelvis with contrast. Right upper quadrant ultrasound showing multiple gallstones. ERCP with sphincterotomy performed on day 3.\nDischarge Plan: Clear liquid diet for 1 week. No alcohol. Follow-up with GI in 2 weeks for elective laparoscopic cholecystectomy scheduling."
+  },
+  {
+    "doc_id": "DOC005",
+    "type": "clinical_note",
+    "patient_id": "PT-1005",
+    "date": "2024-01-19",
+    "text": "PROGRESS NOTE - ONCOLOGY\nPatient: Robert K., 71-year-old male with Stage IIIB Non-Small Cell Lung Cancer (NSCLC).\nTreatment: Patient is currently on Cycle 4 of Carboplatin and Paclitaxel chemotherapy with concurrent radiation therapy to the right lung.\nResponse Assessment: Most recent PET-CT shows partial response with 30% reduction in primary tumor size. No new metastatic lesions.\nSide Effects: Grade 2 peripheral neuropathy in bilateral feet. Mild fatigue. No significant nausea with current antiemetic regimen.\nMedications: Carboplatin AUC 5, Paclitaxel 175 mg/m2 every 21 days. Ondansetron 8mg before chemotherapy. Dexamethasone 4mg twice daily on treatment days. Gabapentin 300mg three times daily for neuropathy.\nPlan: Continue current chemotherapy regimen. Neurologic assessment next cycle. Consider dose reduction of Paclitaxel if neuropathy worsens. Repeat imaging after Cycle 6."
+  }
+]

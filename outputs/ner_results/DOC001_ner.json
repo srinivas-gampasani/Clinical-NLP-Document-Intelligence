@@ -1,0 +1,134 @@
+{
+  "doc_id": "DOC001",
+  "patient_id": "PT-1001",
+  "doc_type": "discharge_summary",
+  "entity_counts": {
+    "DIAGNOSIS": 4,
+    "MEDICATION": 6,
+    "PROCEDURE": 3,
+    "LAB_VALUE": 1,
+    "ANATOMY": 1
+  },
+  "entities": [
+    {
+      "text": "Type 2 Diabetes Mellitus",
+      "label": "DIAGNOSIS",
+      "start": 119,
+      "end": 143,
+      "confidence": 0.95,
+      "context": "agnosis: The patient was diagnosed with Type 2 Diabetes Mellitus and Hypertension. A secondary finding o"
+    },
+    {
+      "text": "Hypertension",
+      "label": "DIAGNOSIS",
+      "start": 148,
+      "end": 160,
+      "confidence": 0.95,
+      "context": "nosed with Type 2 Diabetes Mellitus and Hypertension. A secondary finding of Chronic Kidney"
+    },
+    {
+      "text": "Chronic Kidney Disease Stage 3",
+      "label": "DIAGNOSIS",
+      "start": 185,
+      "end": 215,
+      "confidence": 0.95,
+      "context": "nd Hypertension. A secondary finding of Chronic Kidney Disease Stage 3 was noted during admission. Medications"
+    },
+    {
+      "text": "Metformin 1000mg",
+      "label": "MEDICATION",
+      "start": 280,
+      "end": 296,
+      "confidence": 0.95,
+      "context": "on. Medications: Patient was prescribed Metformin 1000mg twice daily, Lisinopril 10mg once daily"
+    },
+    {
+      "text": "Lisinopril 10mg",
+      "label": "MEDICATION",
+      "start": 310,
+      "end": 325,
+      "confidence": 0.95,
+      "context": "rescribed Metformin 1000mg twice daily, Lisinopril 10mg once daily, and Atorvastatin 40mg at be"
+    },
+    {
+      "text": "Atorvastatin 40mg",
+      "label": "MEDICATION",
+      "start": 342,
+      "end": 359,
+      "confidence": 0.95,
+      "context": "daily, Lisinopril 10mg once daily, and Atorvastatin 40mg at bedtime. Aspirin 81mg was continued"
+    },
+    {
+      "text": "Aspirin 81mg",
+      "label": "MEDICATION",
+      "start": 372,
+      "end": 384,
+      "confidence": 0.95,
+      "context": "aily, and Atorvastatin 40mg at bedtime. Aspirin 81mg was continued from prior regimen. Proce"
+    },
+    {
+      "text": "HbA1c blood test",
+      "label": "PROCEDURE",
+      "start": 431,
+      "end": 447,
+      "confidence": 0.95,
+      "context": "ntinued from prior regimen. Procedures: HbA1c blood test performed on admission showing 8.4%. Re"
+    },
+    {
+      "text": "Renal function panel",
+      "label": "PROCEDURE",
+      "start": 485,
+      "end": 505,
+      "confidence": 0.95,
+      "context": "st performed on admission showing 8.4%. Renal function panel completed. Echocardiogram performed sho"
+    },
+    {
+      "text": "Echocardiogram",
+      "label": "PROCEDURE",
+      "start": 517,
+      "end": 531,
+      "confidence": 0.95,
+      "context": "g 8.4%. Renal function panel completed. Echocardiogram performed showing mild left ventricular"
+    },
+    {
+      "text": "left ventricular hypertrophy",
+      "label": "DIAGNOSIS",
+      "start": 555,
+      "end": 583,
+      "confidence": 0.95,
+      "context": ". Echocardiogram performed showing mild left ventricular hypertrophy. Hospital Course: Patient was stabilize"
+    },
+    {
+      "text": "left ventricular",
+      "label": "ANATOMY",
+      "start": 555,
+      "end": 571,
+      "confidence": 0.95,
+      "context": ". Echocardiogram performed showing mild left ventricular hypertrophy. Hospital Course: Patient w"
+    },
+    {
+      "text": "insulin",
+      "label": "MEDICATION",
+      "start": 628,
+      "end": 635,
+      "confidence": 0.8,
+      "context": "pital Course: Patient was stabilized on insulin drip initially then transitioned to ora"
+    },
+    {
+      "text": "Amlodipine 5mg",
+      "label": "MEDICATION",
+      "start": 737,
+      "end": 751,
+      "confidence": 0.95,
+      "context": "ressure was controlled with addition of Amlodipine 5mg. Nephrology was consulted for CKD manag"
+    },
+    {
+      "text": "blood glucose exceeds 300 mg/dL",
+      "label": "LAB_VALUE",
+      "start": 934,
+      "end": 965,
+      "confidence": 0.95,
+      "context": "or blood glucose daily. Return to ER if blood glucose exceeds 300 mg/dL."
+    }
+  ]
+}

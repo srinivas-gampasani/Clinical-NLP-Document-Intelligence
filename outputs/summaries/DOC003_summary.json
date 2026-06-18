@@ -1,0 +1,38 @@
+{
+  "doc_id": "DOC003",
+  "patient_id": "PT-1003",
+  "doc_type": "clinical_note",
+  "primary_diagnoses": [
+    "Coronary Artery Disease",
+    "Myocardial Infarction",
+    "Non-ST Elevation Myocardial Infarction",
+    "NSTEMI"
+  ],
+  "medications": [
+    "Clopidogrel 75mg",
+    "Metoprolol Succinate 50mg",
+    "Nitroglycerin",
+    "Rosuvastatin 20mg",
+    "Heparin"
+  ],
+  "procedures": [
+    "EKG",
+    "Echocardiogram",
+    "cardiac catheterization"
+  ],
+  "key_findings": [
+    "Non-ST Elevation Myocardial Infarction (NSTEMI)",
+    "Admit to cardiac care unit",
+    "Cardiology recommends urgent cardiac catheterization"
+  ],
+  "action_items": [
+    "Admit to cardiac care unit",
+    "Start Heparin drip",
+    "recommends urgent cardiac catheterization",
+    "Continue dual antiplatelet therapy"
+  ],
+  "structured_summary": "[CLINICAL NOTE]\nPatient ID: PT-1003 | Date: 2024-01-17\n\nPRIMARY DIAGNOSES:\n  \u2022 Coronary Artery Disease\n  \u2022 Myocardial Infarction\n  \u2022 Non-ST Elevation Myocardial Infarction\n  \u2022 NSTEMI\n\nMEDICATIONS:\n  \u2022 Clopidogrel 75mg\n  \u2022 Metoprolol Succinate 50mg\n  \u2022 Nitroglycerin\n  \u2022 Rosuvastatin 20mg\n  \u2022 Heparin\n\nPROCEDURES / TESTS:\n  \u2022 EKG\n  \u2022 Echocardiogram\n  \u2022 cardiac catheterization\n\nKEY FINDINGS:\n  \u2022 Non-ST Elevation Myocardial Infarction (NSTEMI)\n  \u2022 Admit to cardiac care unit\n  \u2022 Cardiology recommends urgent cardiac catheterization\n\nACTION ITEMS / PLAN:\n  \u2022 Admit to cardiac care unit\n  \u2022 Start Heparin drip\n  \u2022 recommends urgent cardiac catheterization",
+  "original_length": 128,
+  "summary_length": 88,
+  "compression_ratio": 0.688
+}

@@ -1,0 +1,35 @@
+{
+  "doc_id": "DOC005",
+  "patient_id": "PT-1005",
+  "doc_type": "clinical_note",
+  "primary_diagnoses": [
+    "Non-Small Cell Lung Cancer",
+    "NSCLC",
+    "peripheral neuropathy"
+  ],
+  "medications": [
+    "Carboplatin",
+    "Paclitaxel",
+    "Paclitaxel 175 mg",
+    "Ondansetron 8mg",
+    "Dexamethasone 4mg",
+    "Gabapentin 300mg"
+  ],
+  "procedures": [
+    "chemotherapy",
+    "radiation therapy",
+    "PET-CT"
+  ],
+  "key_findings": [
+    "Most recent PET-CT shows partial response with 30% reduction in primary tumor size",
+    "No new metastatic lesions"
+  ],
+  "action_items": [
+    "Continue current chemotherapy regimen",
+    "Repeat imaging after Cycle 6"
+  ],
+  "structured_summary": "[CLINICAL NOTE]\nPatient ID: PT-1005 | Date: 2024-01-19\n\nPRIMARY DIAGNOSES:\n  \u2022 Non-Small Cell Lung Cancer\n  \u2022 NSCLC\n  \u2022 peripheral neuropathy\n\nMEDICATIONS:\n  \u2022 Carboplatin\n  \u2022 Paclitaxel\n  \u2022 Paclitaxel 175 mg\n  \u2022 Ondansetron 8mg\n  \u2022 Dexamethasone 4mg\n\nPROCEDURES / TESTS:\n  \u2022 chemotherapy\n  \u2022 radiation therapy\n  \u2022 PET-CT\n\nKEY FINDINGS:\n  \u2022 Most recent PET-CT shows partial response with 30% reduction in primary tumor size\n  \u2022 No new metastatic lesions\n\nACTION ITEMS / PLAN:\n  \u2022 Continue current chemotherapy regimen\n  \u2022 Repeat imaging after Cycle 6",
+  "original_length": 124,
+  "summary_length": 81,
+  "compression_ratio": 0.653
+}

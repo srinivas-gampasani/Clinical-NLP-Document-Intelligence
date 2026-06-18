@@ -1,0 +1,37 @@
+[
+  {
+    "status": "SUCCESS",
+    "doc_id": "DOC001",
+    "ner_entity_count": 15,
+    "summary_words": 101,
+    "compression_ratio": 0.765
+  },
+  {
+    "status": "SUCCESS",
+    "doc_id": "DOC002",
+    "ner_entity_count": 21,
+    "summary_words": 80,
+    "compression_ratio": 0.816
+  },
+  {
+    "status": "SUCCESS",
+    "doc_id": "DOC003",
+    "ner_entity_count": 22,
+    "summary_words": 88,
+    "compression_ratio": 0.688
+  },
+  {
+    "status": "SUCCESS",
+    "doc_id": "DOC004",
+    "ner_entity_count": 17,
+    "summary_words": 94,
+    "compression_ratio": 0.746
+  },
+  {
+    "status": "SUCCESS",
+    "doc_id": "DOC005",
+    "ner_entity_count": 17,
+    "summary_words": 81,
+    "compression_ratio": 0.653
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "doc_id": "DOC004",
+  "patient_id": "PT-1004",
+  "doc_type": "discharge_summary",
+  "primary_diagnoses": [
+    "Acute Pancreatitis",
+    "Cholelithiasis"
+  ],
+  "medications": [
+    "morphine",
+    "Pantoprazole 40mg",
+    "Ondansetron 4mg",
+    "Acetaminophen 500mg"
+  ],
+  "procedures": [
+    "CT abdomen",
+    "cholecystectomy",
+    "ultrasound",
+    "ERCP with sphincterotomy",
+    "laparoscopic cholecystectomy"
+  ],
+  "key_findings": [
+    "Patient presented with severe epigastric pain, nausea, and vomiting",
+    "Lipase was elevated at 1240 U/L",
+    "CT abdomen confirmed acute pancreatitis with peripancreatic fat stranding"
+  ],
+  "action_items": [
+    "consulted and recommended cholecystectomy after pancreatitis resolves",
+    "Follow-up with GI in 2 weeks for elective laparoscopic cholecystectomy scheduling"
+  ],
+  "structured_summary": "[DISCHARGE SUMMARY]\nPatient ID: PT-1004 | Date: 2024-01-18\n\nPRIMARY DIAGNOSES:\n  \u2022 Acute Pancreatitis\n  \u2022 Cholelithiasis\n\nMEDICATIONS:\n  \u2022 morphine\n  \u2022 Pantoprazole 40mg\n  \u2022 Ondansetron 4mg\n  \u2022 Acetaminophen 500mg\n\nPROCEDURES / TESTS:\n  \u2022 CT abdomen\n  \u2022 cholecystectomy\n  \u2022 ultrasound\n  \u2022 ERCP with sphincterotomy\n\nKEY FINDINGS:\n  \u2022 Patient presented with severe epigastric pain, nausea, and vomiting\n  \u2022 Lipase was elevated at 1240 U/L\n  \u2022 CT abdomen confirmed acute pancreatitis with peripancreatic fat stranding\n\nACTION ITEMS / PLAN:\n  \u2022 consulted and recommended cholecystectomy after pancreatitis resolves\n  \u2022 Follow-up with GI in 2 weeks for elective laparoscopic cholecystectomy scheduling",
+  "original_length": 126,
+  "summary_length": 94,
+  "compression_ratio": 0.746
+}

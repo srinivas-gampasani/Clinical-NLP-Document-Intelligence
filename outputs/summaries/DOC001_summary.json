@@ -1,0 +1,39 @@
+{
+  "doc_id": "DOC001",
+  "patient_id": "PT-1001",
+  "doc_type": "discharge_summary",
+  "primary_diagnoses": [
+    "Type 2 Diabetes Mellitus",
+    "Hypertension",
+    "Chronic Kidney Disease Stage 3"
+  ],
+  "medications": [
+    "Metformin 1000mg",
+    "Lisinopril 10mg",
+    "Atorvastatin 40mg",
+    "Aspirin 81mg",
+    "insulin",
+    "Amlodipine 5mg"
+  ],
+  "procedures": [
+    "HbA1c blood test",
+    "Renal function panel",
+    "Echocardiogram"
+  ],
+  "key_findings": [
+    "Patient was stabilized on insulin drip initially then transitioned to oral medications",
+    "Blood pressure was controlled with addition of Amlodipine 5mg",
+    "Nephrology was consulted for CKD management"
+  ],
+  "action_items": [
+    "admitted on 01/10/2024",
+    "continued from prior regimen",
+    "consulted for CKD management",
+    "Follow-up with endocrinology in 2 weeks",
+    "Continue low-sodium diet"
+  ],
+  "structured_summary": "[DISCHARGE SUMMARY]\nPatient ID: PT-1001 | Date: 2024-01-15\n\nPRIMARY DIAGNOSES:\n  \u2022 Type 2 Diabetes Mellitus\n  \u2022 Hypertension\n  \u2022 Chronic Kidney Disease Stage 3\n\nMEDICATIONS:\n  \u2022 Metformin 1000mg\n  \u2022 Lisinopril 10mg\n  \u2022 Atorvastatin 40mg\n  \u2022 Aspirin 81mg\n  \u2022 insulin\n\nPROCEDURES / TESTS:\n  \u2022 HbA1c blood test\n  \u2022 Renal function panel\n  \u2022 Echocardiogram\n\nKEY FINDINGS:\n  \u2022 Patient was stabilized on insulin drip initially then transitioned to oral medications\n  \u2022 Blood pressure was controlled with addition of Amlodipine 5mg\n  \u2022 Nephrology was consulted for CKD management\n\nACTION ITEMS / PLAN:\n  \u2022 admitted on 01/10/2024\n  \u2022 continued from prior regimen\n  \u2022 consulted for CKD management",
+  "original_length": 132,
+  "summary_length": 101,
+  "compression_ratio": 0.765
+}

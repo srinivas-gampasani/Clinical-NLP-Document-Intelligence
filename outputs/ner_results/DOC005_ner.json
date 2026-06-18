@@ -1,0 +1,150 @@
+{
+  "doc_id": "DOC005",
+  "patient_id": "PT-1005",
+  "doc_type": "clinical_note",
+  "entity_counts": {
+    "DIAGNOSIS": 4,
+    "MEDICATION": 5,
+    "PROCEDURE": 5,
+    "LAB_VALUE": 1,
+    "ANATOMY": 2
+  },
+  "entities": [
+    {
+      "text": "Non-Small Cell Lung Cancer",
+      "label": "DIAGNOSIS",
+      "start": 78,
+      "end": 104,
+      "confidence": 0.95,
+      "context": "rt K., 71-year-old male with Stage IIIB Non-Small Cell Lung Cancer (NSCLC). Treatment: Patient is currentl"
+    },
+    {
+      "text": "NSCLC",
+      "label": "DIAGNOSIS",
+      "start": 106,
+      "end": 111,
+      "confidence": 0.8,
+      "context": "Stage IIIB Non-Small Cell Lung Cancer (NSCLC). Treatment: Patient is currently on Cy"
+    },
+    {
+      "text": "chemotherapy",
+      "label": "PROCEDURE",
+      "start": 187,
+      "end": 199,
+      "confidence": 0.95,
+      "context": "n Cycle 4 of Carboplatin and Paclitaxel chemotherapy with concurrent radiation therapy to th"
+    },
+    {
+      "text": "radiation therapy",
+      "label": "PROCEDURE",
+      "start": 216,
+      "end": 233,
+      "confidence": 0.95,
+      "context": "Paclitaxel chemotherapy with concurrent radiation therapy to the right lung. Response Assessment:"
+    },
+    {
+      "text": "right lung",
+      "label": "ANATOMY",
+      "start": 241,
+      "end": 251,
+      "confidence": 0.95,
+      "context": "ith concurrent radiation therapy to the right lung. Response Assessment: Most recent PET-C"
+    },
+    {
+      "text": "PET-CT",
+      "label": "PROCEDURE",
+      "start": 286,
+      "end": 292,
+      "confidence": 0.8,
+      "context": "lung. Response Assessment: Most recent PET-CT shows partial response with 30% reducti"
+    },
+    {
+      "text": "30% reduction",
+      "label": "LAB_VALUE",
+      "start": 321,
+      "end": 334,
+      "confidence": 0.95,
+      "context": "cent PET-CT shows partial response with 30% reduction in primary tumor size. No new metastati"
+    },
+    {
+      "text": "metastatic lesions",
+      "label": "DIAGNOSIS",
+      "start": 365,
+      "end": 383,
+      "confidence": 0.95,
+      "context": "reduction in primary tumor size. No new metastatic lesions. Side Effects: Grade 2 peripheral neuro"
+    },
+    {
+      "text": "peripheral neuropathy",
+      "label": "DIAGNOSIS",
+      "start": 407,
+      "end": 428,
+      "confidence": 0.95,
+      "context": "tastatic lesions. Side Effects: Grade 2 peripheral neuropathy in bilateral feet. Mild fatigue. No sig"
+    },
+    {
+      "text": "bilateral feet",
+      "label": "ANATOMY",
+      "start": 432,
+      "end": 446,
+      "confidence": 0.95,
+      "context": "fects: Grade 2 peripheral neuropathy in bilateral feet. Mild fatigue. No significant nausea wi"
+    },
+    {
+      "text": "Carboplatin AUC 5",
+      "label": "MEDICATION",
+      "start": 530,
+      "end": 547,
+      "confidence": 0.95,
+      "context": "urrent antiemetic regimen. Medications: Carboplatin AUC 5, Paclitaxel 175 mg/m2 every 21 days. On"
+    },
+    {
+      "text": "Paclitaxel 175 mg/m2",
+      "label": "MEDICATION",
+      "start": 549,
+      "end": 569,
+      "confidence": 0.95,
+      "context": "egimen. Medications: Carboplatin AUC 5, Paclitaxel 175 mg/m2 every 21 days. Ondansetron 8mg before c"
+    },
+    {
+      "text": "Ondansetron 8mg",
+      "label": "MEDICATION",
+      "start": 585,
+      "end": 600,
+      "confidence": 0.95,
+      "context": "5, Paclitaxel 175 mg/m2 every 21 days. Ondansetron 8mg before chemotherapy. Dexamethasone 4mg"
+    },
+    {
+      "text": "chemotherapy",
+      "label": "PROCEDURE",
+      "start": 608,
+      "end": 620,
+      "confidence": 0.95,
+      "context": "2 every 21 days. Ondansetron 8mg before chemotherapy. Dexamethasone 4mg twice daily on treat"
+    },
+    {
+      "text": "Dexamethasone 4mg",
+      "label": "MEDICATION",
+      "start": 622,
+      "end": 639,
+      "confidence": 0.95,
+      "context": "s. Ondansetron 8mg before chemotherapy. Dexamethasone 4mg twice daily on treatment days. Gabapent"
+    },
+    {
+      "text": "Gabapentin 300mg",
+      "label": "MEDICATION",
+      "start": 671,
+      "end": 687,
+      "confidence": 0.95,
+      "context": "sone 4mg twice daily on treatment days. Gabapentin 300mg three times daily for neuropathy. Plan:"
+    },
+    {
+      "text": "chemotherapy",
+      "label": "PROCEDURE",
+      "start": 745,
+      "end": 757,
+      "confidence": 0.95,
+      "context": "for neuropathy. Plan: Continue current chemotherapy regimen. Neurologic assessment next cyc"
+    }
+  ]
+}
